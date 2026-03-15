@@ -11,15 +11,15 @@ export default {
       colors: {
         // Dark palette
         dark: {
-          bg:      "#05090f",
-          bg2:     "#090f1a",
+          bg:      "rgba(5,9,15,0.92)",
+          bg2:     "rgba(9,15,26,0.90)",
           surface: "#0e1825",
           border:  "#162233",
         },
         // Light palette (ice blue)
         ice: {
-          bg:      "#e8f6fb",
-          bg2:     "#daeef8",
+          bg:      "rgba(232,246,251,0.88)",
+          bg2:     "rgba(218,238,248,0.88)",
           surface: "#ffffff",
           border:  "#b0ddf0",
         },

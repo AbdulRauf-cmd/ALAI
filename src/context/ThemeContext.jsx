@@ -16,7 +16,6 @@ export function ThemeProvider({ children }) {
     localStorage.setItem("alai-theme", dark ? "dark" : "light");
   }, [dark]);
 
-  // Theme token object — single source of truth for all colors
   const T = dark
     ? {
         isDark: true,
@@ -33,19 +32,21 @@ export function ThemeProvider({ children }) {
         accentC:    "#00c8f0",
         accent2C:   "#006ea8",
         accentBg:   "bg-accent",
-        glowC:      "rgba(0,200,240,0.15)",
-        glow2C:     "rgba(0,200,240,0.07)",
+        glowC:      "rgba(0,200,240,0.18)",
+        glow2C:     "rgba(0,200,240,0.08)",
         navBg:      "bg-dark-bg/80",
         tagBg:      "bg-dark-surface",
         cardHover:  "hover:bg-dark-surface",
         shadowCard: "shadow-card-dark",
         heroClass:  "hero-gradient-dark",
         waveColors: [
-          "rgba(0,180,220,0.22)","rgba(0,100,180,0.15)",
-          "rgba(0,180,220,0.13)","rgba(0,80,160,0.10)",
-          "rgba(0,150,200,0.08)",
+          "rgba(0,200,240,0.55)",
+          "rgba(0,130,200,0.42)",
+          "rgba(0,180,230,0.48)",
+          "rgba(0,100,180,0.36)",
+          "rgba(0,220,255,0.32)",
         ],
-        particleC:  "rgba(0,200,240,",
+        particleC: "rgba(0,200,240,",
       }
     : {
         isDark: false,
@@ -70,11 +71,13 @@ export function ThemeProvider({ children }) {
         shadowCard: "shadow-card-light",
         heroClass:  "hero-gradient-light",
         waveColors: [
-          "rgba(0,140,200,0.20)","rgba(0,100,160,0.14)",
-          "rgba(0,160,210,0.10)","rgba(0,80,140,0.08)",
-          "rgba(0,120,180,0.06)",
+          "rgba(0,100,160,0.45)",
+          "rgba(0,80,140,0.38)",
+          "rgba(0,120,180,0.42)",
+          "rgba(0,60,120,0.30)",
+          "rgba(0,140,200,0.35)",
         ],
-        particleC:  "rgba(0,140,200,",
+        particleC: "rgba(0,140,200,",
       };
 
   return (

@@ -137,4 +137,3 @@ Theme colors are defined in:
 ## 📝 License
 
 © 2025 ALAI Solutions. All rights reserved.
-# ALAI

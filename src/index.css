@@ -104,18 +104,24 @@
 .dark  { --accent-color: #00c8f0; --glow: rgba(0,200,240,0.15); }
 .light { --accent-color: #0077aa; --glow: rgba(0,120,170,0.12); }
 
+/* ── SECTION BACKGROUNDS — semi-transparent so wave canvas shows through ── */
+/* Override Tailwind color utilities with rgba equivalents */
+.bg-dark-bg   { background-color: rgba(5,9,15,0.92)    !important; }
+.bg-dark-bg2  { background-color: rgba(9,15,26,0.90)   !important; }
+.bg-ice-bg    { background-color: rgba(232,246,251,0.88) !important; }
+.bg-ice-bg2   { background-color: rgba(218,238,248,0.88) !important; }
+
 /* ── ANIMATED GRADIENT BG ── */
+/* Hero gradients — no opaque base so the wave canvas shows through */
 .hero-gradient-dark {
   background:
-    radial-gradient(ellipse 80% 60% at 10% 20%, rgba(0,110,168,0.12) 0%, transparent 60%),
-    radial-gradient(ellipse 60% 50% at 90% 80%, rgba(0,200,240,0.06) 0%, transparent 50%),
-    #05090f;
+    radial-gradient(ellipse 80% 60% at 10% 20%, rgba(0,110,168,0.14) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 90% 80%, rgba(0,200,240,0.07) 0%, transparent 50%);
 }
 .hero-gradient-light {
   background:
-    radial-gradient(ellipse 80% 60% at 10% 20%, rgba(0,150,210,0.15) 0%, transparent 60%),
-    radial-gradient(ellipse 60% 50% at 90% 80%, rgba(0,120,180,0.10) 0%, transparent 50%),
-    #e8f6fb;
+    radial-gradient(ellipse 80% 60% at 10% 20%, rgba(0,150,210,0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 90% 80%, rgba(0,120,180,0.12) 0%, transparent 50%);
 }
 
 /* ── MOBILE MENU ── */
